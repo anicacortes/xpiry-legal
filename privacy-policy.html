@@ -35,9 +35,10 @@ not sell personal data, does not show advertising, and does not profile or make 
     password (managed by Supabase Auth). If you sign in with Google: the email address and basic profile name that
     Google shares with your consent.</li>
   <li><strong>Your pantry</strong> — while signed in, the items you add are synced to the cloud: item name,
-    category, expiry date, date added, fridge/freezer location, and update timestamps. For photos the cloud receives
-    only a device-local file path, <strong>never the image itself</strong>; product photos and expiry-date scans
-    stay on your device and are processed on-device (Google ML Kit, which does not upload images).</li>
+    category, expiry date, date added, fridge/freezer location, and update timestamps. Product photos are
+    <strong>not synced</strong>: neither the image nor its device file path ever leaves your device, and
+    expiry-date scans are processed on-device (Google ML Kit, which does not upload images). A photo you
+    take on one device will therefore not appear on your other devices.</li>
   <li><strong>Barcode product lookups</strong> — when you scan a barcode, the barcode value is sent to the
     <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer">Open Food Facts</a> open
     product database to retrieve the product name. The request is anonymous with respect to your Xpiry account.</li>
